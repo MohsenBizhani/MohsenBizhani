@@ -50,18 +50,16 @@ Uncertainty-aware motion forecasting and real-time trajectory planning on **Argo
 
 ---
 
-### 🧠 Project GENESIS
-An embodied desktop AI architecture combining a local LLM inference server, FastAPI/WebSocket CoreLoop gateway, hybrid vector + FTS5 memory retrieval (`sqlite-vec`), and a Godot 4 VRM avatar overlay.
+### 🧠 Project GENESIS *(Private / In Development)*
+An embodied local-first desktop AI agent built for low-latency, offline interaction. Features a **Fast Mind** local LLM inference server, a **FastAPI/WebSocket CoreLoop** gateway, **hybrid RAG memory** combining vector similarity (`sqlite-vec`) with full-text search (FTS5), and a real-time **Godot 4 VRM** desktop avatar overlay.
 
-`Python` `FastAPI` `WebSockets` `sqlite-vec` `LLMs` `Local Inference`
-
+`Python` `FastAPI` `WebSockets` `sqlite-vec` `FTS5` `Godot 4` `Local LLMs`
 ---
 
-### 📈 Supply Chain Lead-Time Prediction Platform
-A closed-source client-server forecasting platform featuring a multi-stage **CatBoost & Ridge** regression backend, a **Bun/TypeScript** LAN gateway, Excel/CSV ingestion, and a Windows installer built with Inno Setup.
+### 📈 Supply Chain Lead-Time Prediction Platform *(Closed-Source)*
+An end-to-end, offline-capable client-server forecasting platform engineered for industrial supply chains. Combines a multi-stage **CatBoost & Ridge** regression pipeline (Python) with a lightweight **Bun/TypeScript** LAN gateway, automated Excel/CSV ingestion, and a self-contained Windows installer packaged via **Inno Setup**.
 
-`Python` `CatBoost` `TypeScript` `Bun` `Inno Setup`
-
+`Python` `CatBoost` `scikit-learn` `TypeScript` `Bun` `Inno Setup` `Client-Server`
 ---
 
 ### 🤖 [GPT Assistant API](https://github.com/MohsenBizhani/gpt-assistant-api)
