@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm an **M.Sc. student in Industrial Engineering (Systems Modeling & Data Analysis)** with a background in **Computer Engineering**. My work sits at the intersection of **machine learning, operations research / metaheuristic optimization, and safety-critical AI systems** — from uncertainty-aware trajectory planning for autonomous driving to local LLM agent architectures.
+I'm an **M.Sc. student in Industrial Engineering (Systems Modeling & Data Analysis)** with a background in **Computer Science**. My work sits at the intersection of **machine learning, operations research / metaheuristic optimization, and safety-critical AI systems** — from uncertainty-aware trajectory planning for autonomous driving to local LLM agent architectures.
 
 I care about building reproducible, production-grade software and rigorous research that bridges theory and real-world engineering.
 
