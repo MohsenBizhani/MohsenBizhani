@@ -5,21 +5,20 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Mohsen+%F0%9F%91%8B;Python+%26+AI+Developer+from+Iran;Building+APIs%2C+ML+Tools+%26+AI+Apps;Open+to+Remote+Work+%26+Visa+Sponsorship" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A5ACD&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Mohsen+Bizhani+%F0%9F%91%8B;M.Sc.+in+Industrial+Eng.+(Systems+Modeling+%26+Data);ML%2C+Optimization+%26+Safe+Autonomous+Driving;Open+to+Research+Internships+%26+Global+Roles" />
 </p>
 
 ---
 
 ## About Me
 
-I'm a CS student and self-driven developer from Iran. I build real things with Python — AI-powered apps, backend APIs, and data-driven tools that solve actual problems.
+I'm an **M.Sc. student in Industrial Engineering (Systems Modeling & Data Analysis)** with a background in **Computer Engineering**. My work sits at the intersection of **machine learning, operations research / metaheuristic optimization, and safety-critical AI systems** — from uncertainty-aware trajectory planning for autonomous driving to local LLM agent architectures.
 
-I don't just study tech, I ship it. Whether it's a gold price predictor using time-series ML, a full FastAPI backend for GPT-powered conversations, or a CLI security tool — I focus on writing working, clean software.
+I care about building reproducible, production-grade software and rigorous research that bridges theory and real-world engineering.
 
-- 🔭 Currently building AI/ML applications and production-ready APIs
-- 🌱 Deepening my skills in LLM fine-tuning, RAG systems, and scalable backend design
-- 💼 **Actively open to remote roles, freelance projects, and visa-sponsored positions**
-- 🌍 Based in Iran — available to work globally
+- 🔬 **Research:** Single-author manuscript under review at *Computers & Operations Research* on Slack-Aware Simulated Annealing; exploring trainable **Sugeno fuzzy inference** & **Conformal Prediction** for uncertainty quantification
+- 🚗 **Currently building:** [`safe-frenet-cp`](https://github.com/MohsenBizhani/safe-frenet-cp) — uncertainty-aware motion forecasting & real-time C++ Frenet trajectory planning on Argoverse 2
+- 💼 **Open to:** International **research internships**, **Ph.D. opportunities**, and **AI/ML / Optimization engineering roles** (with visa sponsorship or remote)
 - ♟️ Chess player in my spare time ([challenge me](https://www.chess.com/member/MohsenBizhani))
 
 ---
@@ -28,46 +27,55 @@ I don't just study tech, I ship it. Whether it's a gold price predictor using ti
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL%20%2F%20DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white"/>
 </p>
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 🔮 [Nostradamus — Gold Price Predictor](https://github.com/MohsenBizhani/Nostradamus)
-A machine learning web app that forecasts gold spot prices by date. Built on Flask with a clean UI and a time-series ML model under the hood. Designed as a scalable foundation — the core model can be retrained for stocks, crypto, or any financial time-series with minimal changes.
+### 🚗 [safe-frenet-cp](https://github.com/MohsenBizhani/safe-frenet-cp) *(In Progress)*
+Uncertainty-aware motion forecasting and real-time trajectory planning on **Argoverse 2**. Combines a lightweight **HiVT-Lite** vector transformer (PyTorch), a **Conformal-Calibrated Type-1 Sugeno** nonconformity layer for provable safety sets, and a **C++ Frenet-lattice + Slack-Aware SA** planner via `nanobind`.
 
-`Python` `Flask` `Machine Learning` `Time-Series` `SQLite` `HTML/CSS`
+`Python` `PyTorch` `C++` `nanobind` `DuckDB` `Conformal Prediction` `Autonomous Driving`
+
+---
+
+### 🧠 Project GENESIS
+An embodied desktop AI architecture combining a local LLM inference server, FastAPI/WebSocket CoreLoop gateway, hybrid vector + FTS5 memory retrieval (`sqlite-vec`), and a Godot 4 VRM avatar overlay.
+
+`Python` `FastAPI` `WebSockets` `sqlite-vec` `LLMs` `Local Inference`
+
+---
+
+### 📈 Supply Chain Lead-Time Prediction Platform
+A closed-source client-server forecasting platform featuring a multi-stage **CatBoost & Ridge** regression backend, a **Bun/TypeScript** LAN gateway, Excel/CSV ingestion, and a Windows installer built with Inno Setup.
+
+`Python` `CatBoost` `TypeScript` `Bun` `Inno Setup`
 
 ---
 
 ### 🤖 [GPT Assistant API](https://github.com/MohsenBizhani/gpt-assistant-api)
-A production-style FastAPI backend for managing multi-turn ChatGPT conversations. Features include thread management, file uploads, image analysis, message regeneration, reply threading, and pagination. Built to be dropped into any product that needs a robust LLM conversation layer.
+A production-style FastAPI backend for managing multi-turn LLM conversations with thread management, file uploads, image analysis, message regeneration, reply threading, and pagination.
 
-`Python` `FastAPI` `OpenAI API` `SQLite` `REST API`
-
----
-
-### 🔐 [Password Generator](https://github.com/MohsenBizhani/PasswordGenerator)
-A CLI tool that generates secure, customizable passwords with built-in strength analysis. Focused on flexibility and practical security.
-
-`Python` `CLI` `Security`
+`Python` `FastAPI` `REST API` `SQLite`
 
 ---
 
-### 📉 [linreg](https://github.com/MohsenBizhani/linreg)
-Linear Regression from scratch — no ML libraries required. Pure Python implementation.
+## 📝 Research Highlights
 
-`Python` `Machine Learning` `Gradient Descent` `Mathematics` `Data Analysis`
+- **Multi-Objective Optimization:** *An Analytical Slack-Aware Population Multi-Objective Simulated Annealing Algorithm with Nonlinear S-Curve Cooling for the Green p-Hub Centre Routing Problem* — First & corresponding author (submitted to *Computers & Operations Research*, Dec 2026)
+- **Neuro-Fuzzy Reliability:** Trainable Type-1 Sugeno fuzzy inference layer for cross-flight-class remaining useful life (RUL) prediction on the NASA N-CMAPSS dataset
+- **Biomedical ML:** Drug-combination synergy prediction integrating BioGRID protein-protein interaction networks, DrugComb, DepMap, and gene signature datasets
 
 ---
 
@@ -84,28 +92,17 @@ Linear Regression from scratch — no ML libraries required. Pure Python impleme
 
 ---
 
-## 📚 Currently Learning
+## 📫 Let's Connect
 
-- Fine-tuning and deploying open-source LLMs
-- Building full-stack AI apps (RAG pipelines, vector databases)
-- System design principles for scalable backend services
-- Advanced Docker & deployment workflows
-
----
-
-
-## 📫 Let's Talk
-
-I'm actively looking for **remote roles**, **freelance projects**, and **visa-sponsored positions** — especially in backend development, AI/ML engineering, or anything at the intersection of the two. If you're building something interesting, reach out.
+I'm actively open to **research collaborations**, **international internships**, **Ph.D. positions**, and **AI/ML & Optimization engineering roles**. Feel free to reach out!
 
 <p align="center">
-  <a href="mailto:bizhani.2002@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:m.bizhani.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://linkedin.com/in/mohsenbizhani"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.chess.com/member/MohsenBizhani"><img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chess.com&logoColor=white"/></a>
 </p>
 
 ---
-
 
 <p align="center">
   <i>"The best way to predict the future is to build it."</i>
