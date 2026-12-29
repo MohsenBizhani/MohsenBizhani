@@ -54,12 +54,14 @@ Uncertainty-aware motion forecasting and real-time trajectory planning on **Argo
 An embodied local-first desktop AI agent built for low-latency, offline interaction. Features a **Fast Mind** local LLM inference server, a **FastAPI/WebSocket CoreLoop** gateway, **hybrid RAG memory** combining vector similarity (`sqlite-vec`) with full-text search (FTS5), and a real-time **Godot 4 VRM** desktop avatar overlay.
 
 `Python` `FastAPI` `WebSockets` `sqlite-vec` `FTS5` `Godot 4` `Local LLMs`
+
 ---
 
 ### 📈 Supply Chain Lead-Time Prediction Platform *(Closed-Source)*
 An end-to-end, offline-capable client-server forecasting platform engineered for industrial supply chains. Combines a multi-stage **CatBoost & Ridge** regression pipeline (Python) with a lightweight **Bun/TypeScript** LAN gateway, automated Excel/CSV ingestion, and a self-contained Windows installer packaged via **Inno Setup**.
 
 `Python` `CatBoost` `scikit-learn` `TypeScript` `Bun` `Inno Setup` `Client-Server`
+
 ---
 
 ### 🤖 [GPT Assistant API](https://github.com/MohsenBizhani/gpt-assistant-api)
@@ -72,8 +74,6 @@ A production-style FastAPI backend for managing multi-turn LLM conversations wit
 ## 📝 Research Highlights
 
 - **Multi-Objective Optimization:** *An Analytical Slack-Aware Population Multi-Objective Simulated Annealing Algorithm with Nonlinear S-Curve Cooling for the Green p-Hub Centre Routing Problem* — First & corresponding author (submitted to *Computers & Operations Research*, Dec 2026)
-- **Neuro-Fuzzy Reliability:** Trainable Type-1 Sugeno fuzzy inference layer for cross-flight-class remaining useful life (RUL) prediction on the NASA N-CMAPSS dataset
-- **Biomedical ML:** Drug-combination synergy prediction integrating BioGRID protein-protein interaction networks, DrugComb, DepMap, and gene signature datasets
 
 ---
 
